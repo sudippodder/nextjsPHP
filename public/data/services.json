@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Web Development",
+    "icon": "Code",
+    "description": "Build powerful, scalable web applications tailored to your business needs with cutting-edge technologies.",
+    "features": [
+      "Custom Web Applications",
+      "E-Commerce Solutions",
+      "Progressive Web Apps (PWA)",
+      "API Development & Integration",
+      "CMS Development"
+    ],
+    "tools": ["React", "Next.js", "Node.js", "Python", "PHP", "Laravel"],
+    "benefits": [
+      "Responsive design for all devices",
+      "SEO-optimized architecture",
+      "Fast loading speeds",
+      "Secure and scalable infrastructure"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Mobile Development",
+    "icon": "Smartphone",
+    "description": "Create stunning iOS and Android applications that provide seamless user experiences and drive engagement.",
+    "features": [
+      "Native iOS & Android Apps",
+      "Cross-Platform Development",
+      "App Store Optimization",
+      "Push Notifications",
+      "In-App Purchases"
+    ],
+    "tools": ["React Native", "Flutter", "Swift", "Kotlin", "Firebase"],
+    "benefits": [
+      "Single codebase for multiple platforms",
+      "Native performance",
+      "Offline functionality",
+      "Regular updates and maintenance"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Design",
+    "icon": "Palette",
+    "description": "Design beautiful, intuitive interfaces that delight users and enhance brand identity.",
+    "features": [
+      "User Research & Analysis",
+      "Wireframing & Prototyping",
+      "Visual Design",
+      "Usability Testing",
+      "Design Systems"
+    ],
+    "tools": ["Figma", "Adobe XD", "Sketch", "InVision", "Photoshop"],
+    "benefits": [
+      "User-centered design approach",
+      "Increased user engagement",
+      "Brand consistency",
+      "Accessibility compliance"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Digital Marketing",
+    "icon": "TrendingUp",
+    "description": "Grow your online presence and reach your target audience with data-driven marketing strategies.",
+    "features": [
+      "SEO Optimization",
+      "Social Media Marketing",
+      "Content Marketing",
+      "PPC Campaigns",
+      "Email Marketing"
+    ],
+    "tools": ["Google Analytics", "SEMrush", "HubSpot", "Mailchimp", "Facebook Ads"],
+    "benefits": [
+      "Increased website traffic",
+      "Higher conversion rates",
+      "Better ROI",
+      "Brand awareness"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "position": "CEO, ShopMart Inc.",
+    "company": "ShopMart Inc.",
+    "image": "https://randomuser.me/api/portraits/women/1.jpg",
+    "text": "NS Tech Service transformed our online presence completely. Their e-commerce solution increased our sales by 300% and the support has been exceptional.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "position": "Founder, FitLife Pro",
+    "company": "FitLife Pro",
+    "image": "https://randomuser.me/api/portraits/men/2.jpg",
+    "text": "The fitness app they built exceeded all our expectations. The user engagement is phenomenal and the code quality is top-notch.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "position": "Director, PropertyHub",
+    "company": "PropertyHub",
+    "image": "https://randomuser.me/api/portraits/women/3.jpg",
+    "text": "Working with NS Tech Service was a pleasure. They delivered our real estate portal on time and within budget. Highly recommended!",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "position": "CTO, QuickBite",
+    "company": "QuickBite",
+    "image": "https://randomuser.me/api/portraits/men/4.jpg",
+    "text": "Their expertise in mobile development is outstanding. Our food delivery app handles thousands of orders daily without any issues.",
+    "rating": 5
+  }
+]
